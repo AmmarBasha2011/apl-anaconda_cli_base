@@ -1,0 +1,20 @@
+{
+  "name": "anaconda_cli_base",
+  "package": "anaconda-cli-base",
+  "version": "1.0.0",
+  "title": "مكتبة anaconda_cli_base — مكتبة anaconda_cli_base للغة APL للغة APL",
+  "description": "مكتبة anaconda_cli_base للغة APL. كلمات عربية للغة APL تلف حزمة anaconda_cli_base.",
+  "entry": "anaconda_cli_base_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "anaconda-cli-base"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "anaconda_cli_base"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-anaconda_cli_base"
+}
